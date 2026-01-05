@@ -1,0 +1,6 @@
+AC_hours,Heater_hours,Temperature,Occupants,EV_charging,Peak_usage,Energy_kwh
+5,0,32,4,1,1,420
+3,1,30,3,0,0,310
+6,0,35,5,1,1,480
+2,2,28,2,0,0,260
+7,0,36,6,1,1,510
